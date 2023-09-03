@@ -39,9 +39,9 @@ using UsedAttackDefs, it creates a Coroutine for every attack type it has in its
 in addition. it uses OnTriggerEnter for target Acquisition since its very cheap in computing power.
 
 ## UsedAttackDef
-the base class for an attack. its virtually the same as the scriptableObject of an attack but with the addition function of the:
-SetBaseStats(BaseAttackSCDef) - pass in the base attack scriptable to set the base stats of this object
-Upgrade(Wrapper Enum, Wrapper Values) - using switch-cases, the upgrade method uses reflection to increase the stat based on the enum type and the associated value (increase) of it. 
+the base class for an attack. its virtually the same as the scriptableObject of an attack but with the addition function of the: \n
+SetBaseStats(BaseAttackSCDef) - pass in the base attack scriptable to set the base stats of this object \n
+Upgrade(Wrapper Enum, Wrapper Values) - using switch-cases, the upgrade method uses reflection to increase the stat based on the enum type and the associated value (increase) of it. \n
 
 ## BaseAttackSCDef
 defines the base on an attack. 
