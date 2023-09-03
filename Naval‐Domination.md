@@ -8,10 +8,6 @@ this is used to make a thing (turret in this case) rotate at a certain speed.
 protected void RotateToTarget()
     {
         Vector3 aimpos = _currentTarget.gameObject.transform.position;
-        /// !!!
-        /// make the code for preaimging etc. use it 
-        /// !!!
-
         var _targetPos = _currentTarget.gameObject.transform.position;
         _targetPos.y = 0;
         float step = (_currentRotateSpeed * 0.5f) * Time.deltaTime;
