@@ -1,0 +1,3 @@
+Welcome to the WidgetsAndSnippets wiki!
+
+here i put stuff i can use for later..... 
