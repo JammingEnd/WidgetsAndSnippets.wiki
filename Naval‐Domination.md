@@ -4,7 +4,7 @@
 honestly, i just put this here for two blocks of code 
 
 this is used to make a thing (turret in this case) rotate at a certain speed.
-`
+```
 protected void RotateToTarget()
     {
         Vector3 aimpos = _currentTarget.gameObject.transform.position;
@@ -16,10 +16,10 @@ protected void RotateToTarget()
         //newDir.y = Mathf.Clamp(this.transform.rotation.y, TurretClamp.x, TurretClamp.y);
         this.transform.rotation = Quaternion.LookRotation(newDir);
     }
-`
+```
 
 this piece of code checks is the forward of the thing (turret in this case) looks in the direction of the target
-`
+```
 void CheckToAttack()
     {
         if (_canAttack)
@@ -36,7 +36,7 @@ void CheckToAttack()
 
         }
     }
-`
+```
 
 ## Movement
 this is the script used to simulation the movement of a boat 
